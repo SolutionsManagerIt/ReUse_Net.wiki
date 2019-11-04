@@ -5,6 +5,9 @@ Since it is designed to be really platform/architecture independent and highly p
 
 The idea about this framework is to create simple reusable code blocks, both common an specific to current platform/language type.
 
+Using .NET we trying to heavy use delegates, lambda methods and linq queries.
+All the methods are applied as extensions methods (using this notation and very useful quick type code functions).
+
 Here are some details on ReUse Net Solution structure.
 
 * Base folder - contains base code, same for all c-like languages (Java, C#, C++)
@@ -19,5 +22,5 @@ There some base common code structures available in all ReUse frameworks
 * Mx - common code methods execution context, defining code launch type - try/catch, measure performance
 * f<...> - common functions delegates with multiple arguments
 * v<...> - common void functions delegates with multiple arguments
-* c<...> - common functions delegates with multiple arguments
+* c<...> - common class union structures with multiple types
 * s<...> - common functions delegates with multiple arguments
